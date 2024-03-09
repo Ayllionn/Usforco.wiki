@@ -14,7 +14,6 @@
 ### ORM et données
 
 > Un orm simple qui permet la gestion de données pour des système de niveaux ou autre<br>
-> Et si ça ne vous convient pas un système de fichier statics est disponible qui gère les objets JSON et autre
 ```python
 bot.schema
 class TableNameWitheoutUnderScore: #documentation sur l'ORM plus complète dans la suite de la documentation
@@ -22,6 +21,7 @@ class TableNameWitheoutUnderScore: #documentation sur l'ORM plus complète dans 
     age = int
     data = dict
 ```
+> Et si ça ne vous convient pas un système de fichier statics est disponible qui gère les objets JSON et autre
 ```python
 bot.set_static(f"{interaction.guild.id}/welcome_channel_id.txt", str(channel_id)) #permet de crée un fichier static dans un chemin précis
 id_welcom_channel = int(bot.get_static(f"{interaction.guild.id}/welcome_channel_id.txt")) #permet de le récupéré en résistant le fichier et son chemin
