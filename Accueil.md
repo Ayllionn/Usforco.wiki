@@ -15,6 +15,16 @@
 
 > Un orm simple qui permet la gestion de données pour des système de niveaux ou autre<br>
 > Et si ça ne vous convient pas un système de fichier statics est disponible qui gère les objets JSON et autre
+```python
+bot.schema
+class TableNameWitheoutUnderScore:
+    name = str
+    age = int
+    data = dict
+```
+```python
+bot.set_static(f"{interaction.guild.id}/welcome_channel_id.txt", str(channel_id))
+```
 
 ### Des systèmes utiles proposé et simple d'utilisation
 
