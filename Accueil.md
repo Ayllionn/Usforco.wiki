@@ -7,5 +7,9 @@
 ### Portabilité
 
 > **Compatibilité** Windows/Linux<br>
-> **Facilité** pour migré les programmes d'un poste a un autre ou d'un projet a un autre<br>
-> **Simplicité** déployer des outils en plus et les rendre simple a utilisé
+> **Facilité** pour migré les programmes d'un poste a un autre ou d'un projet a un autre
+
+### Outils
+
+> **ORM** implémenté dans le bot et plutôt simple a utilisé<br>
+> **Gestion** du serveur et des projets indépendamment.
