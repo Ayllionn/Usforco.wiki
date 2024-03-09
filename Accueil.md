@@ -15,7 +15,7 @@
 
 > Un orm simple qui permet la gestion de données pour des système de niveaux ou autre<br>
 ```python
-bot.schema
+@bot.schema
 class TableNameWitheoutUnderScore: #documentation sur l'ORM plus complète dans la suite de la documentation
     name = str
     age = int
