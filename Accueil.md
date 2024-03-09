@@ -24,7 +24,7 @@ class TableNameWitheoutUnderScore: #documentation sur l'ORM plus complète dans 
 > Et si ça ne vous convient pas un système de fichier statics est disponible qui gère les objets JSON et autre
 ```python
 bot.set_static(f"{interaction.guild.id}/welcome_channel_id.txt", str(channel_id)) #permet de crée un fichier static dans un chemin précis
-id_welcom_channel = int(bot.get_static(f"{interaction.guild.id}/welcome_channel_id.txt")) #permet de le récupéré en résistant le fichier et son chemin
+id_welcom_channel = int(bot.get_static(f"{interaction.guild.id}/welcome_channel_id.txt")) #permet de le récupéré en précisant le fichier et son chemin
 ```
 
 ### Des systèmes utiles proposé et simple d'utilisation
