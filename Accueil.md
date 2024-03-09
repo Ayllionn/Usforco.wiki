@@ -11,5 +11,11 @@
 
 ## 2. Outils
 
-> **ORM** implémenté dans le bot et plutôt simple a utilisé<br>
-> **Gestion** du serveur et des projets indépendamment.
+### ORM et données
+
+> Un orm simple qui permet la gestion de données pour des système de niveaux ou autre<br>
+> Et si ça ne vous convient pas un système de fichier statics est disponible qui gère les objets JSON et autre
+
+### Des systèmes utiles proposé et simple d'utilisation
+
+> Comme un système de sauvegarde des views. Le redéploient se fait tout seul au démarrage du bot ainsi que la vérification que le message ou est la view concerné existe toujours.
