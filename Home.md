@@ -1,6 +1,9 @@
-# Sommaire
+# Documentation
 
 1. [Bot]()
+2. [ORM]()
+3. [Gestion des projets]()
+4. [Installation rapide]()
 
 ***
 
